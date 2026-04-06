@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos — Lista de la Compra</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <div id="appHeader"></div>
+        <main class="main-content">
+            <div class="lista-toolbar">
+                <span class="lista-contador" id="contadorLista">Lista vacía</span>
+                <div class="btn-group">
+                    <button class="btn btn-secondary" id="btnMostrar">Ver lista</button>
+                    <button class="btn btn-secondary" id="btnListas">Historial</button>
+                    <button class="btn btn-primary"   id="btnGuardar">Guardar lista</button>
+                </div>
+            </div>
+            <div class="categorias-bar" id="categoriasContainer"></div>
+            <div class="productos-grid" id="productosGrid"></div>
+
+            <div class="carrito-panel" id="carritoPanel">
+                <button class="carrito-toggle no-desktop" id="carritoToggle" aria-label="Ver carrito">
+                    ▲ <span id="carritoToggleLabel">Ver carrito</span>
+                </button>
+                <div class="carrito-body" id="carritoBody">
+                    <div class="carrito-items" id="carritoItems">
+                        <span class="carrito-vacio">Selecciona productos para añadirlos</span>
+                    </div>
+                    <div class="carrito-total">
+                        <span class="carrito-total__num" id="carritoTotal">0</span>
+                        <span class="carrito-total__label">artículos</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal cantidad -->
+    <div class="modal-overlay hidden" id="modalOverlay">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+            <h3 class="modal-titulo" id="modalTitulo"></h3>
+            <div class="modal-body">
+                <label for="modalCantidad" class="form-label">Cantidad</label>
+                <div class="modal-qty-controls">
+                    <button class="btn-qty" id="btnQtyMinus">−</button>
+                    <input type="number" id="modalCantidad" class="form-input modal-input" value="1" min="1" max="99">
+                    <button class="btn-qty" id="btnQtyPlus">+</button>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="btnModalCancelar">Cancelar</button>
+                <button class="btn btn-primary"   id="btnModalAceptar">Añadir</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/datos.js"></script>
+    <script src="js/usuario.js"></script>
+    <script src="js/producto.js"></script>
+    <script src="js/lista.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

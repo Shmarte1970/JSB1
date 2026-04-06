@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro — Lista de la Compra</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <div id="appHeader"></div>
+        <main class="main-content">
+            <div class="card" style="max-width:600px;margin:2rem auto;">
+                <h2 class="card-title">Nuevo usuario</h2>
+                <form id="registroForm" class="form" novalidate autocomplete="off">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nombre" class="form-label">Nombre</label>
+                            <input type="text" id="nombre" class="form-input" required>
+                            <span class="form-error" id="nombreError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="apellidos" class="form-label">Apellidos</label>
+                            <input type="text" id="apellidos" class="form-input" required>
+                            <span class="form-error" id="apellidosError"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="direccion" class="form-label">Dirección</label>
+                        <input type="text" id="direccion" class="form-input" required>
+                        <span class="form-error" id="direccionError"></span>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="poblacion" class="form-label">Población</label>
+                            <select id="poblacion" class="form-select">
+                                <option value="">Selecciona...</option>
+                            </select>
+                            <span class="form-error" id="poblacionError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="codigoPostal" class="form-label">Código postal</label>
+                            <input type="text" id="codigoPostal" class="form-input" maxlength="5" placeholder="00000">
+                            <span class="form-error" id="codigoPostalError"></span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="telefono" class="form-label">Teléfono</label>
+                            <input type="tel" id="telefono" class="form-input" placeholder="6XX XXX XXX">
+                            <span class="form-error" id="telefonoError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="correo" class="form-label">Correo electrónico</label>
+                            <input type="email" id="correo" class="form-input" placeholder="correo@ejemplo.com">
+                            <span class="form-error" id="correoError"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="usuario" class="form-label">Nombre de usuario</label>
+                        <input type="text" id="usuario" class="form-input" autocomplete="new-password" required>
+                        <span class="form-error" id="usuarioError"></span>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contrasena" class="form-label">Contraseña</label>
+                            <input type="password" id="contrasena" class="form-input" autocomplete="new-password">
+                            <span class="form-error" id="contrasenaError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmar" class="form-label">Confirmar contraseña</label>
+                            <input type="password" id="confirmar" class="form-input">
+                            <span class="form-error" id="confirmarError"></span>
+                        </div>
+                    </div>
+                    <div class="btn-group">
+                        <button type="submit" class="btn btn-primary">Registrarse</button>
+                        <button type="button" id="btnVolver" class="btn btn-secondary">Volver</button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+    <script src="js/datos.js"></script>
+    <script src="js/usuario.js"></script>
+    <script src="js/producto.js"></script>
+    <script src="js/lista.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

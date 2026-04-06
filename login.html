@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceder — Lista de la Compra</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <div id="appHeader"></div>
+        <div class="auth-container">
+            <div class="card auth-card">
+                <h2 class="card-title">Iniciar sesión</h2>
+                <form id="loginForm" class="form" novalidate autocomplete="off">
+                    <div class="form-group">
+                        <label for="usuario" class="form-label">Usuario</label>
+                        <input type="text" id="usuario" class="form-input" placeholder="Nombre de usuario" required>
+                        <span class="form-error" id="usuarioError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="contrasena" class="form-label">Contraseña</label>
+                        <input type="password" id="contrasena" class="form-input" placeholder="Contraseña" required>
+                        <span class="form-error" id="contrasenaError"></span>
+                    </div>
+                    <span class="form-error" id="loginMsg"></span>
+                    <div class="btn-group">
+                        <button type="submit" class="btn btn-primary btn-full">Aceptar</button>
+                        <button type="button" id="btnNuevoUsuario" class="btn btn-secondary btn-full">Nuevo usuario</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="js/datos.js"></script>
+    <script src="js/usuario.js"></script>
+    <script src="js/producto.js"></script>
+    <script src="js/lista.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
